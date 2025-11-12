@@ -1,4 +1,4 @@
-import React, { useId } from 'react'
+import { useId } from 'react'
 
 export default function InputBox({
     label,
@@ -8,16 +8,24 @@ export default function InputBox({
     currencyOptions = [],
     selectCurrency = "bdt",
     amountDisable = false,
-    currencyDisable = false, 
+    currencyDisable = false,
     className = ""
 }) {
 
     const amountInputId = useId()
 
+    const currencies = currencyOptions.map((currency) => {
+        return (
+            <option key={currency} value={currency}>
+                {currency}
+            </option>
+        );
+    });
+
     return (
         <div className={`bg-white p-3 rounded-lg text-sm flex ${className}`}>
             <div className="w-1/2">
-                <label 
+                <label
                     className="text-black/40 mb-2 inline-block"
                     htmlFor={amountInputId}
                 >
@@ -30,31 +38,17 @@ export default function InputBox({
                     placeholder="Amount"
                     disabled={amountDisable}
                     value={amount}
-                    onChange={(e) => {
-                        onAmountChange && onAmountChange(Number(e.target.value))
-                    }}
+                    onChange={(e) => onAmountChange && onAmountChange(Number(e.target.value))}
                 />
             </div>
             <div className="w-1/2 flex flex-wrap justify-end text-right">
                 <p className="text-black/40 mb-2 w-full">Currency Type</p>
-                <select 
+                <select
                     className="rounded-lg px-1 py-1 bg-gray-100 cursor-pointer outline-none"
                     value={selectCurrency}
-                    onChange={(e) => {
-                        onCurrencyChange && onCurrencyChange(e.target.value)
-                    }}
+                    onChange={(e) => onCurrencyChange && onCurrencyChange(e.target.value)}
                     disabled={currencyDisable}
-                >
-                    {
-                        currencyOptions.map(curren => {
-                            <option 
-                                key={curren}
-                                value={curren}
-                            >
-                                {curren}
-                            </option>
-                        })
-                    }
+                >{currencies}
                 </select>
             </div>
         </div>
