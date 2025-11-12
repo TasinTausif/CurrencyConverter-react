@@ -1,18 +1,60 @@
-# React + Vite
+# 💱 React Currency Converter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**React Currency Converter** is a modern, front-end only web app built with **React**, **Vite**, and **Tailwind CSS**.  
+It uses a public currency conversion API, incorporates React hooks (including a custom hook), and provides a clean, responsive UI for converting between currencies.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- 🌍 Real-time currency conversion using a remote API  
+- 🔧 Configurable inputs: amount, from-currency, to-currency  
+- 🧠 Built with React functional components and hooks (including a custom hook for conversion logic)  
+- 🎨 Styled using Tailwind CSS for a utility-first, mobile-friendly design  
+- ⚡ Built with Vite for fast development and build performance  
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+---
 
-Note: This will impact Vite dev & build performances.
+## 🛠️ Tech Stack & Tools
 
-## Expanding the ESLint configuration
+| Category         | Technologies                             |
+|------------------|------------------------------------------|
+| Front-end        | React (functional components + hooks)    |
+| Build Tool       | Vite                                     |
+| Styling          | Tailwind CSS                             |
+| API Integration  | Fetch / Axios (or similar) for currency API |
+| Custom Logic     | Custom React hook for conversion logic  |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📦 Getting Started
+
+### Prerequisites  
+- Node.js (v14 or higher recommended)  
+- npm (or yarn)  
+
+### Installation  
+1. **Clone the repository**  
+   ```bash
+   git clone https://github.com/TasinTausif/CurrencyConverter-react.git
+   cd CurrencyConverter-react
+
+2. Install dependencies
+   ```bash
+   npm install
+
+3. Start the development server
+    ```bash
+    npm run dev
+4. Open the app
+    Visit http://localhost:5173 (or the URL shown in console) in your browser.
+
+## 🎮 How to Use
+
+Enter or select the amount you want to convert.
+
+Choose the "From" currency and the "To" currency from the dropdowns.
+
+The app fetches the current conversion rate and displays the converted amount.
+
+(Optional) A flip / swap icon may allow reversing the currencies quickly.
