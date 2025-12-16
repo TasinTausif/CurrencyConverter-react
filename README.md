@@ -2,6 +2,21 @@
 
 **React Currency Converter** is a modern, front-end only web app built with **React**, **Vite**, and **Tailwind CSS**.  
 It uses a public currency conversion API, incorporates React hooks (including a custom hook), and provides a clean, responsive UI for converting between currencies.
+Used "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/" API for conversion rate
+
+---
+
+## 🌐 Live Demo
+
+ **Check today's currency rate here:**  
+👉 https://currency-converter-react-bph5.vercel.app/
+
+---
+
+## 📸 Screenshots
+
+### Convert Currency
+<img src="./screenshots/converter.png" alt="Currency Converter" />
 
 ---
 
@@ -17,13 +32,14 @@ It uses a public currency conversion API, incorporates React hooks (including a 
 
 ## 🛠️ Tech Stack & Tools
 
-| Category         | Technologies                             |
-|------------------|------------------------------------------|
-| Front-end        | React (functional components + hooks)    |
-| Build Tool       | Vite                                     |
-| Styling          | Tailwind CSS                             |
+| Category         | Technologies                                |
+|------------------|---------------------------------------------|
+| Front-end        | React (functional components + hooks)       |
+| Build Tool       | Vite                                        |
+| Styling          | Tailwind CSS                                |
 | API Integration  | Fetch / Axios (or similar) for currency API |
-| Custom Logic     | Custom React hook for conversion logic  |
+| Custom Logic     | Custom React hook for conversion logic      |
+| Hosting          | Vercel                                      |
 
 ---
 
@@ -31,7 +47,7 @@ It uses a public currency conversion API, incorporates React hooks (including a 
 
 ### Prerequisites  
 - Node.js (v14 or higher recommended)  
-- npm (or yarn)  
+- npm  
 
 ### Installation  
 1. **Clone the repository**  
@@ -56,5 +72,3 @@ Enter or select the amount you want to convert.
 Choose the "From" currency and the "To" currency from the dropdowns.
 
 The app fetches the current conversion rate and displays the converted amount.
-
-(Optional) A flip / swap icon may allow reversing the currencies quickly.
